@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a9d2f75] - 2026-12-31 11:52:45 IST
+
+- **Progression**: `a95a8d8` --> `a9d2f75`
+- **Old Commit Hash**: `a95a8d8`
+- **New Commit Hash**: `a9d2f75`
+- **Timestamp (IST)**: `2026-12-31 11:52:45 IST`
+- **Commit Message**: `feat(ui): add 3-slide onboarding screen with skip, next, and get started`
+
+### Progression Summary
+Added `Source-Code/lib/screens/onboarding_screen.dart` with three Material 3 introduction slides (light and dark themes), animated page indicators, and Skip, Next, and Get Started buttons.
+Updated `Source-Code/lib/app.dart` to show onboarding when `showOnboarding` is true and persist completion in `SharedPreferences` under `onboarding_completed`.
+Updated `Source-Code/lib/main.dart` to load `onboarding_completed` before launching `RainWaterApp`.
+Updated `Source-Code/test/widget_test.dart` to cover the app shell, the Next/Get Started slide flow, and the Skip shortcut.
+
+### Keylogger Report
+Screenshot not captured (Flutter SDK is not installed on this machine).
+Untracked keylogger log `setup/keylogger/Windows/logs/2026-12-31__11-07-39.log` is left unstaged and excluded from commits.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
