@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/app_strings.dart';
+import '../widgets/language_picker_sheet.dart';
+
 class _OnboardingSlide {
   const _OnboardingSlide({
     required this.badge,
@@ -42,49 +45,48 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   final PageController _pageController = PageController();
   int _currentPage = 0;
 
-  static const _slides = <_OnboardingSlide>[
-    _OnboardingSlide(
-      badge: 'SMART HARVESTING',
-      title: 'Capture Every Drop',
-      description:
-          'Measure your rooftop area and local rainfall to discover how much clean rainwater you can collect throughout the year.',
-      icon: Icons.water_drop_rounded,
-      accentIcon: Icons.cloud_rounded,
-      secondaryIcon: Icons.eco_rounded,
-      statLabel: 'Est. Yield',
-      statValue: '85%+',
-      gradientLight: [Color(0xFF177B86), Color(0xFF2EA39D)],
-      gradientDark: [Color(0xFF0E4F56), Color(0xFF1E6E6B)],
-    ),
-    _OnboardingSlide(
-      badge: 'PLAN WITH EASE',
-      title: 'Size Your Tank Right',
-      description:
-          'Compare roof materials, runoff coefficients, and tank capacities so your rainwater system fits your home and budget.',
-      icon: Icons.calculate_rounded,
-      accentIcon: Icons.roofing_rounded,
-      secondaryIcon: Icons.storage_rounded,
-      statLabel: 'Accuracy',
-      statValue: 'Custom',
-      gradientLight: [Color(0xFF1E6A8F), Color(0xFF2D95B5)],
-      gradientDark: [Color(0xFF12445D), Color(0xFF1D6278)],
-    ),
-    _OnboardingSlide(
-      badge: 'OFFLINE READY',
-      title: 'Track & Learn Anywhere',
-      description:
-          'Keep a history of your calculations and browse practical filtration and storage guides anytime—no internet needed.',
-      icon: Icons.menu_book_rounded,
-      accentIcon: Icons.history_rounded,
-      secondaryIcon: Icons.offline_pin_rounded,
-      statLabel: 'Access',
-      statValue: 'Offline',
-      gradientLight: [Color(0xFF2B7A69), Color(0xFF4AA186)],
-      gradientDark: [Color(0xFF1A4E43), Color(0xFF2D6A57)],
-    ),
-  ];
+  List<_OnboardingSlide> _buildSlides(AppStrings s) => <_OnboardingSlide>[
+        _OnboardingSlide(
+          badge: s.slide1Badge,
+          title: s.slide1Title,
+          description: s.slide1Desc,
+          icon: Icons.water_drop_rounded,
+          accentIcon: Icons.cloud_rounded,
+          secondaryIcon: Icons.eco_rounded,
+          statLabel: s.slide1StatLabel,
+          statValue: '85%+',
+          gradientLight: const [Color(0xFF177B86), Color(0xFF2EA39D)],
+          gradientDark: const [Color(0xFF0E4F56), Color(0xFF1E6E6B)],
+        ),
+        _OnboardingSlide(
+          badge: s.slide2Badge,
+          title: s.slide2Title,
+          description: s.slide2Desc,
+          icon: Icons.calculate_rounded,
+          accentIcon: Icons.roofing_rounded,
+          secondaryIcon: Icons.storage_rounded,
+          statLabel: s.slide2StatLabel,
+          statValue: s.slide2StatValue,
+          gradientLight: const [Color(0xFF1E6A8F), Color(0xFF2D95B5)],
+          gradientDark: const [Color(0xFF12445D), Color(0xFF1D6278)],
+        ),
+        _OnboardingSlide(
+          badge: s.slide3Badge,
+          title: s.slide3Title,
+          description: s.slide3Desc,
+          icon: Icons.menu_book_rounded,
+          accentIcon: Icons.history_rounded,
+          secondaryIcon: Icons.offline_pin_rounded,
+          statLabel: s.slide3StatLabel,
+          statValue: s.slide3StatValue,
+          gradientLight: const [Color(0xFF2B7A69), Color(0xFF4AA186)],
+          gradientDark: const [Color(0xFF1A4E43), Color(0xFF2D6A57)],
+        ),
+      ];
 
-  bool get _isLastPage => _currentPage == _slides.length - 1;
+  static const int _slideCount = 3;
+
+  bool get _isLastPage => _currentPage == _slideCount - 1;
 
   @override
   void dispose() {
@@ -108,7 +110,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     final theme = Theme.of(context);
     final colors = theme.colorScheme;
     final isDark = theme.brightness == Brightness.dark;
-    final activeSlide = _slides[_currentPage];
+    final strings = AppStrings.of(context);
+    final slides = _buildSlides(strings);
+    final activeSlide = slides[_currentPage];
     final activeColors =
         isDark ? activeSlide.gradientDark : activeSlide.gradientLight;
 
@@ -116,11 +120,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       body: SafeArea(
         child: Column(
           children: [
-            // Top bar with brand label and Skip button
+            // Top bar with brand label, language switcher, and Skip button
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 12, 16, 4),
               child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Row(
                     children: [
@@ -138,7 +141,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       ),
                       const SizedBox(width: 10),
                       Text(
-                        'RainWater',
+                        strings.brandName,
                         style: theme.textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.w800,
                           letterSpacing: -0.2,
@@ -146,6 +149,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       ),
                     ],
                   ),
+                  const Spacer(),
+                  const LanguageButton(),
+                  const SizedBox(width: 4),
                   AnimatedOpacity(
                     opacity: _isLastPage ? 0 : 1,
                     duration: const Duration(milliseconds: 200),
@@ -156,13 +162,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         style: TextButton.styleFrom(
                           foregroundColor: colors.onSurfaceVariant,
                           padding: const EdgeInsets.symmetric(
-                            horizontal: 14,
+                            horizontal: 12,
                             vertical: 8,
                           ),
                         ),
-                        child: const Text(
-                          'Skip',
-                          style: TextStyle(fontWeight: FontWeight.w600),
+                        child: Text(
+                          strings.skip,
+                          style: const TextStyle(fontWeight: FontWeight.w600),
                         ),
                       ),
                     ),
@@ -175,10 +181,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             Expanded(
               child: PageView.builder(
                 controller: _pageController,
-                itemCount: _slides.length,
+                itemCount: slides.length,
                 onPageChanged: (index) => setState(() => _currentPage = index),
                 itemBuilder: (context, index) {
-                  final slide = _slides[index];
+                  final slide = slides[index];
                   return _SlideContent(slide: slide, isDark: isDark);
                 },
               ),
@@ -193,7 +199,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   // Animated page indicator dots
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
-                    children: List.generate(_slides.length, (index) {
+                    children: List.generate(slides.length, (index) {
                       final isActive = index == _currentPage;
                       return AnimatedContainer(
                         duration: const Duration(milliseconds: 280),
@@ -242,14 +248,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                               ),
                               icon: const Icon(Icons.arrow_forward_rounded),
                               iconAlignment: IconAlignment.end,
-                              label: const Text('Get Started'),
+                              label: Text(strings.getStarted),
                             ),
                           )
                         : Row(
                             key: const ValueKey('next_row'),
                             children: [
                               Text(
-                                '${_currentPage + 1} of ${_slides.length}',
+                                strings.stepOf(_currentPage + 1, slides.length),
                                 style: theme.textTheme.bodyMedium?.copyWith(
                                   color: colors.onSurfaceVariant,
                                   fontWeight: FontWeight.w600,
@@ -276,7 +282,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                                   ),
                                   icon: const Icon(Icons.arrow_forward_rounded),
                                   iconAlignment: IconAlignment.end,
-                                  label: const Text('Next'),
+                                  label: Text(strings.next),
                                 ),
                               ),
                             ],

@@ -55,4 +55,30 @@ void main() {
 
     expect(find.text('Calculate'), findsOneWidget);
   });
+
+  testWidgets('Language picker switches UI between English, Tamil, and Hindi',
+      (tester) async {
+    await tester.pumpWidget(const RainWaterApp(showOnboarding: false));
+
+    // Open language picker from dashboard
+    await tester.tap(find.text('EN'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Choose Language'), findsOneWidget);
+    await tester.tap(find.text('தமிழ்'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('மழைநீர்'), findsOneWidget);
+    expect(find.text('TA'), findsOneWidget);
+
+    // Switch to Hindi
+    await tester.tap(find.text('TA'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('हिन्दी'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('वर्षाजल'), findsOneWidget);
+    expect(find.text('HI'), findsOneWidget);
+  });
 }
