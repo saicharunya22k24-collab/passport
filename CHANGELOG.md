@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b6bd74f] - 2026-12-31 11:58:30 IST
+
+- **Progression**: `a9d2f75` --> `c911822` --> `08f01ea` --> `b6bd74f`
+- **Old Commit Hash**: `08f01ea`
+- **New Commit Hash**: `b6bd74f`
+- **Timestamp (IST)**: `2026-12-31 11:58:30 IST`
+- **Commit Message**: `feat(i18n): add multi-language support (EN, TA, HI, TE, ML, ES)`
+
+### Progression Summary
+Added `Source-Code/lib/core/app_strings.dart` with translations for English, Tamil, Hindi, Telugu, Malayalam, and Spanish.
+Added `Source-Code/lib/providers/language_controller.dart` (`LanguageController` + `LanguageScope`) to persist the chosen language in `SharedPreferences` and update the UI live.
+Added `Source-Code/lib/widgets/language_picker_sheet.dart` (`LanguageButton` + modal bottom sheet) and placed the switcher on both Onboarding and Dashboard.
+Localized `app.dart`, `onboarding_screen.dart`, `dashboard_screen.dart`, `calculator_screen.dart`, `history_screen.dart`, and `guide_screen.dart`, and added a widget test switching between English, Tamil, and Hindi.
+
+### Keylogger Report
+Screenshot not captured (Flutter SDK is not installed on this machine).
+Untracked keylogger log `setup/keylogger/Windows/logs/2026-12-31__11-07-39.log` is left unstaged and excluded from commits.
+
+---
+
 ## [a9d2f75] - 2026-12-31 11:52:45 IST
 
 - **Progression**: `a95a8d8` --> `a9d2f75`
