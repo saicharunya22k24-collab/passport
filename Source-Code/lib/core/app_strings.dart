@@ -381,4 +381,401 @@ class AppStrings {
         AppLanguage.malayalam: 'സംഭരണ നിർദ്ദേശങ്ങൾ',
         AppLanguage.spanish: 'Consejos de captación',
       });
+
+  // Premium subscription
+  String get proBadge => _t({
+        AppLanguage.english: 'PRO',
+        AppLanguage.tamil: 'PRO',
+        AppLanguage.hindi: 'PRO',
+        AppLanguage.telugu: 'PRO',
+        AppLanguage.malayalam: 'PRO',
+        AppLanguage.spanish: 'PRO',
+      });
+
+  String get premiumTitle => _t({
+        AppLanguage.english: 'RainWater Pro',
+        AppLanguage.tamil: 'மழைநீர் Pro',
+        AppLanguage.hindi: 'वर्षाजल Pro',
+        AppLanguage.telugu: 'వర్షపునీరు Pro',
+        AppLanguage.malayalam: 'മഴവെള്ളം Pro',
+        AppLanguage.spanish: 'RainWater Pro',
+      });
+
+  String get upgradeBannerTitle => _t({
+        AppLanguage.english: 'Upgrade to Pro',
+        AppLanguage.tamil: 'Pro-வுக்கு மேம்படுத்து',
+        AppLanguage.hindi: 'Pro में अपग्रेड करें',
+        AppLanguage.telugu: 'Pro కి అప్‌గ్రేడ్ చేయండి',
+        AppLanguage.malayalam: 'Pro ലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യൂ',
+        AppLanguage.spanish: 'Mejora a Pro',
+      });
+
+  String get upgradeBannerSubtitle => _t({
+        AppLanguage.english: 'Unlock unlimited history, reports & insights',
+        AppLanguage.tamil: 'வரம்பற்ற வரலாறு, அறிக்கைகள் & குறிப்புகள்',
+        AppLanguage.hindi: 'असीमित इतिहास, रिपोर्ट और विश्लेषण पाएँ',
+        AppLanguage.telugu: 'అపరిమిత చరిత్ర, నివేదికలు & విశ్లేషణ',
+        AppLanguage.malayalam: 'പരിധിയില്ലാത്ത ചരിത്രവും റിപ്പോർട്ടുകളും',
+        AppLanguage.spanish: 'Desbloquea historial ilimitado e informes',
+      });
+
+  String get statusFree => _t({
+        AppLanguage.english: 'FREE PLAN',
+        AppLanguage.tamil: 'இலவச திட்டம்',
+        AppLanguage.hindi: 'मुफ़्त प्लान',
+        AppLanguage.telugu: 'ఉచిత ప్లాన్',
+        AppLanguage.malayalam: 'സൗജന്യ പ്ലാൻ',
+        AppLanguage.spanish: 'PLAN GRATIS',
+      });
+
+  String get statusActive => _t({
+        AppLanguage.english: 'ACTIVE',
+        AppLanguage.tamil: 'செயலில்',
+        AppLanguage.hindi: 'सक्रिय',
+        AppLanguage.telugu: 'సక్రియం',
+        AppLanguage.malayalam: 'സജീവം',
+        AppLanguage.spanish: 'ACTIVO',
+      });
+
+  String get unlockProTitle => _t({
+        AppLanguage.english: 'Plan smarter with RainWater Pro',
+        AppLanguage.tamil: 'மழைநீர் Pro உடன் சிறப்பாக திட்டமிடுங்கள்',
+        AppLanguage.hindi: 'वर्षाजल Pro के साथ बेहतर योजना बनाएँ',
+        AppLanguage.telugu: 'వర్షపునీరు Pro తో తెలివిగా ప్లాన్ చేయండి',
+        AppLanguage.malayalam: 'മഴവെള്ളം Pro ഉപയോഗിച്ച് മികച്ച ആസൂത്രണം',
+        AppLanguage.spanish: 'Planifica mejor con RainWater Pro',
+      });
+
+  String get unlockProSubtitle => _t({
+        AppLanguage.english:
+            'Save unlimited rooftop plans, export clean reports, and unlock advanced seasonal guidance.',
+        AppLanguage.tamil:
+            'வரம்பற்ற கூரைத் திட்டங்களைச் சேமித்து, அறிக்கைகளைப் பதிவிறக்கி மேம்பட்ட வழிகாட்டுதலைப் பெறுங்கள்.',
+        AppLanguage.hindi:
+            'असीमित छत योजनाएँ सहेजें, रिपोर्ट निर्यात करें और उन्नत मौसमी मार्गदर्शन पाएँ।',
+        AppLanguage.telugu:
+            'అపరిమిత పైకప్పు ప్రణాళికలను సేవ్ చేసి, నివేదికలను ఎగుమతి చేయండి.',
+        AppLanguage.malayalam:
+            'പരിധിയില്ലാത്ത മേൽക്കൂര പദ്ധതികൾ സൂക്ഷിക്കാനും റിപ്പോർട്ടുകൾ എക്‌സ്‌പോർട്ട് ചെയ്യാനും സാധിക്കും.',
+        AppLanguage.spanish:
+            'Guarda planes ilimitados, exporta informes y desbloquea guías estacionales avanzadas.',
+      });
+
+  String get choosePlan => _t({
+        AppLanguage.english: 'Choose your plan',
+        AppLanguage.tamil: 'உங்கள் திட்டத்தைத் தேர்ந்தெடுக்கவும்',
+        AppLanguage.hindi: 'अपना प्लान चुनें',
+        AppLanguage.telugu: 'మీ ప్లాన్‌ను ఎంచుకోండి',
+        AppLanguage.malayalam: 'നിങ്ങളുടെ പ്ലാൻ തിരഞ്ഞെടുക്കൂ',
+        AppLanguage.spanish: 'Elige tu plan',
+      });
+
+  String get yearlyPlan => _t({
+        AppLanguage.english: 'Yearly',
+        AppLanguage.tamil: 'ஆண்டு திட்டம்',
+        AppLanguage.hindi: 'वार्षिक',
+        AppLanguage.telugu: 'వార్షికం',
+        AppLanguage.malayalam: 'വാർഷികം',
+        AppLanguage.spanish: 'Anual',
+      });
+
+  String get monthlyPlan => _t({
+        AppLanguage.english: 'Monthly',
+        AppLanguage.tamil: 'மாத திட்டம்',
+        AppLanguage.hindi: 'मासिक',
+        AppLanguage.telugu: 'నెలవారీ',
+        AppLanguage.malayalam: 'പ്രതിമാസം',
+        AppLanguage.spanish: 'Mensual',
+      });
+
+  String get yearlySubtitle => _t({
+        AppLanguage.english: 'Billed once per year · Best value',
+        AppLanguage.tamil: 'ஆண்டுக்கு ஒருமுறை · சிறந்த மதிப்பு',
+        AppLanguage.hindi: 'वर्ष में एक बार · सर्वोत्तम मूल्य',
+        AppLanguage.telugu: 'సంవత్సరానికి ఒకసారి · ఉత్తమ విలువ',
+        AppLanguage.malayalam: 'വർഷത്തിലൊരിക്കൽ · മികച്ച മൂല്യം',
+        AppLanguage.spanish: 'Cobro anual · Mejor valor',
+      });
+
+  String get monthlySubtitle => _t({
+        AppLanguage.english: 'Flexible month-to-month access',
+        AppLanguage.tamil: 'மாதந்தோறும் எளிதான அணுகல்',
+        AppLanguage.hindi: 'लचीला मासिक एक्सेस',
+        AppLanguage.telugu: 'నెలవారీ సులభమైన యాక్సెస్',
+        AppLanguage.malayalam: 'എളുപ്പമുള്ള പ്രതിമാസ ആക്‌സസ്',
+        AppLanguage.spanish: 'Acceso mensual flexible',
+      });
+
+  String get perYear => _t({
+        AppLanguage.english: '/yr',
+        AppLanguage.tamil: '/ஆண்டு',
+        AppLanguage.hindi: '/वर्ष',
+        AppLanguage.telugu: '/సం.',
+        AppLanguage.malayalam: '/വർഷം',
+        AppLanguage.spanish: '/año',
+      });
+
+  String get perMonth => _t({
+        AppLanguage.english: '/mo',
+        AppLanguage.tamil: '/மாதம்',
+        AppLanguage.hindi: '/माह',
+        AppLanguage.telugu: '/నెల',
+        AppLanguage.malayalam: '/മാസം',
+        AppLanguage.spanish: '/mes',
+      });
+
+  String get saveBadge => _t({
+        AppLanguage.english: 'SAVE 33%',
+        AppLanguage.tamil: '33% சேமிப்பு',
+        AppLanguage.hindi: '33% बचाएँ',
+        AppLanguage.telugu: '33% ఆదా',
+        AppLanguage.malayalam: '33% ലാഭം',
+        AppLanguage.spanish: 'AHORRA 33%',
+      });
+
+  String get subscribeNow => _t({
+        AppLanguage.english: 'Subscribe Now',
+        AppLanguage.tamil: 'இப்போது குழுசேரவும்',
+        AppLanguage.hindi: 'अभी सब्सक्राइब करें',
+        AppLanguage.telugu: 'ఇప్పుడే సబ్‌స్క్రైబ్ చేయండి',
+        AppLanguage.malayalam: 'ഇപ്പോൾ സബ്‌സ്‌ക്രൈബ് ചെയ്യൂ',
+        AppLanguage.spanish: 'Suscribirse ahora',
+      });
+
+  String get switchPlan => _t({
+        AppLanguage.english: 'Switch Plan',
+        AppLanguage.tamil: 'திட்டத்தை மாற்றவும்',
+        AppLanguage.hindi: 'प्लान बदलें',
+        AppLanguage.telugu: 'ప్లాన్ మార్చండి',
+        AppLanguage.malayalam: 'പ്ലാൻ മാറ്റുക',
+        AppLanguage.spanish: 'Cambiar plan',
+      });
+
+  String get currentPlanActive => _t({
+        AppLanguage.english: 'Current Plan Active',
+        AppLanguage.tamil: 'தற்போதைய திட்டம் செயலில்',
+        AppLanguage.hindi: 'वर्तमान प्लान सक्रिय है',
+        AppLanguage.telugu: 'ప్రస్తుత ప్లాన్ సక్రియంగా ఉంది',
+        AppLanguage.malayalam: 'നിലവിലെ പ്ലാൻ സജീവമാണ്',
+        AppLanguage.spanish: 'Plan actual activo',
+      });
+
+  String get currentPlan => _t({
+        AppLanguage.english: 'Current plan',
+        AppLanguage.tamil: 'தற்போதைய திட்டம்',
+        AppLanguage.hindi: 'वर्तमान प्लान',
+        AppLanguage.telugu: 'ప్రస్తుత ప్లాన్',
+        AppLanguage.malayalam: 'നിലവിലെ പ്ലാൻ',
+        AppLanguage.spanish: 'Plan actual',
+      });
+
+  String get validUntil => _t({
+        AppLanguage.english: 'Valid until',
+        AppLanguage.tamil: 'செல்லுபடியாகும் தேதி',
+        AppLanguage.hindi: 'वैधता तक',
+        AppLanguage.telugu: 'చెల్లుబాటు తేదీ',
+        AppLanguage.malayalam: 'കാലാവധി',
+        AppLanguage.spanish: 'Válido hasta',
+      });
+
+  String get restorePurchase => _t({
+        AppLanguage.english: 'Restore Purchase',
+        AppLanguage.tamil: 'கொள்முதலை மீட்டெடுக்கவும்',
+        AppLanguage.hindi: 'खरीद पुनर्स्थापित करें',
+        AppLanguage.telugu: 'కొనుగోలును పునరుద్ధరించండి',
+        AppLanguage.malayalam: 'പർച്ചേസ് പുനഃസ്ഥാപിക്കുക',
+        AppLanguage.spanish: 'Restaurar compra',
+      });
+
+  String get includedBenefits => _t({
+        AppLanguage.english: 'What’s included',
+        AppLanguage.tamil: 'உள்ளடக்கப்பட்டவை',
+        AppLanguage.hindi: 'क्या शामिल है',
+        AppLanguage.telugu: 'ఇందులో ఉన్నవి',
+        AppLanguage.malayalam: 'ഉൾപ്പെടുത്തിയിരിക്കുന്നവ',
+        AppLanguage.spanish: 'Qué incluye',
+      });
+
+  String get featureUnlimited => _t({
+        AppLanguage.english: 'Unlimited saved calculations & projects',
+        AppLanguage.tamil: 'வரம்பற்ற கணக்கீடுகள் & திட்டங்கள்',
+        AppLanguage.hindi: 'असीमित गणनाएँ और प्रोजेक्ट सहेजें',
+        AppLanguage.telugu: 'అపరిమిత లెక్కింపులు & ప్రాజెక్టులు',
+        AppLanguage.malayalam: 'പരിധിയില്ലാത്ത കണക്കുകളും പ്രോജക്ടുകളും',
+        AppLanguage.spanish: 'Cálculos y proyectos guardados ilimitados',
+      });
+
+  String get featureInsights => _t({
+        AppLanguage.english: 'Seasonal yield & tank sizing insights',
+        AppLanguage.tamil: 'பருவமழை & தொட்டி அளவு பகுப்பாய்வு',
+        AppLanguage.hindi: 'मौसमी उपज और टैंक आकार विश्लेषण',
+        AppLanguage.telugu: 'సీజనల్ దిగుబడి & ట్యాంక్ విశ్లేషణ',
+        AppLanguage.malayalam: 'സീസണൽ വിളവും ടാങ്ക് വലിപ്പ വിശകലനവും',
+        AppLanguage.spanish: 'Análisis estacional y tamaño de tanque',
+      });
+
+  String get featureExport => _t({
+        AppLanguage.english: 'Export summary reports offline',
+        AppLanguage.tamil: 'சுருக்க அறிக்கைகளை ஆஃப்லைனில் பதிவிறக்கவும்',
+        AppLanguage.hindi: 'ऑफ़लाइन सारांश रिपोर्ट निर्यात करें',
+        AppLanguage.telugu: 'సారాంశ నివేదికలను ఆఫ్‌లైన్‌లో ఎగుమతి చేయండి',
+        AppLanguage.malayalam: 'ഓഫ്‌ലൈനായി റിപ്പോർട്ടുകൾ എക്‌സ്‌പോർട്ട് ചെയ്യാം',
+        AppLanguage.spanish: 'Exporta informes resumidos sin conexión',
+      });
+
+  String get featureGuides => _t({
+        AppLanguage.english: 'Full offline filtration & maintenance guides',
+        AppLanguage.tamil: 'முழு ஆஃப்லைன் வடிகட்டல் & பராமரிப்பு வழிகாட்டி',
+        AppLanguage.hindi: 'पूर्ण ऑफ़लाइन फ़िल्ट्रेशन और रखरखाव गाइड',
+        AppLanguage.telugu: 'పూర్తి ఆఫ్‌లైన్ ఫిల్ట్రేషన్ & నిర్వహణ గైడ్‌లు',
+        AppLanguage.malayalam: 'പൂർണ്ണ ഓഫ്‌ലൈൻ ഫിൽട്രേഷൻ ഗൈഡുകൾ',
+        AppLanguage.spanish: 'Guías completas de filtración sin conexión',
+      });
+
+  String get featureAdFree => _t({
+        AppLanguage.english: 'Clean, distraction-free planning experience',
+        AppLanguage.tamil: 'கவனச்சிதறலற்ற சுத்தமான அனுபவம்',
+        AppLanguage.hindi: 'स्वच्छ और बिना विज्ञापन अनुभव',
+        AppLanguage.telugu: 'అంతరాయం లేని శుభ్రమైన అనుభవం',
+        AppLanguage.malayalam: 'ശുദ്ധമായ പരസ്യരഹിത അനുഭവം',
+        AppLanguage.spanish: 'Experiencia limpia y sin distracciones',
+      });
+
+  String get confirmPurchase => _t({
+        AppLanguage.english: 'Confirm Subscription',
+        AppLanguage.tamil: 'குழுசேரலை உறுதிசெய்க',
+        AppLanguage.hindi: 'सदस्यता की पुष्टि करें',
+        AppLanguage.telugu: 'సబ్‌స్క్రిప్షన్ నిర్ధారించండి',
+        AppLanguage.malayalam: 'സബ്‌സ്‌ക്രിപ്ഷൻ സ്ഥിരീകരിക്കുക',
+        AppLanguage.spanish: 'Confirmar suscripción',
+      });
+
+  String get demoCheckoutNote => _t({
+        AppLanguage.english: 'Demo checkout · No real money charged',
+        AppLanguage.tamil: 'மாதிரி கொள்முதல் · பணம் வசூலிக்கப்படாது',
+        AppLanguage.hindi: 'डेमो चेकआउट · कोई वास्तविक शुल्क नहीं',
+        AppLanguage.telugu: 'డెమో చెక్‌అవుట్ · డబ్బు వసూలు చేయబడదు',
+        AppLanguage.malayalam: 'ഡെമോ ചെക്കൗട്ട് · പണം ഈടാക്കില്ല',
+        AppLanguage.spanish: 'Pago de prueba · Sin cobro real',
+      });
+
+  String get completeDemoPurchase => _t({
+        AppLanguage.english: 'Confirm & Activate Pro',
+        AppLanguage.tamil: 'உறுதிசெய்து Pro-வை செயல்படுத்து',
+        AppLanguage.hindi: 'पुष्टि करें और Pro सक्रिय करें',
+        AppLanguage.telugu: 'నిర్ధారించి Pro ప్రారంభించండి',
+        AppLanguage.malayalam: 'സ്ഥിരീകരിച്ച് Pro സജീവമാക്കുക',
+        AppLanguage.spanish: 'Confirmar y activar Pro',
+      });
+
+  String get cancel => _t({
+        AppLanguage.english: 'Cancel',
+        AppLanguage.tamil: 'ரத்துசெய்',
+        AppLanguage.hindi: 'रद्द करें',
+        AppLanguage.telugu: 'రద్దు',
+        AppLanguage.malayalam: 'റദ്ദാക്കുക',
+        AppLanguage.spanish: 'Cancelar',
+      });
+
+  String get purchaseSuccess => _t({
+        AppLanguage.english: 'RainWater Pro activated! (Demo purchase)',
+        AppLanguage.tamil: 'மழைநீர் Pro செயல்படுத்தப்பட்டது! (மாதிரி)',
+        AppLanguage.hindi: 'वर्षाजल Pro सक्रिय हो गया! (डेमो)',
+        AppLanguage.telugu: 'వర్షపునీరు Pro ప్రారంభించబడింది! (డెమో)',
+        AppLanguage.malayalam: 'മഴവെള്ളം Pro സജീവമായി! (ഡെമോ)',
+        AppLanguage.spanish: '¡RainWater Pro activado! (Compra de prueba)',
+      });
+
+  String get purchaseFailed => _t({
+        AppLanguage.english: 'Could not activate subscription. Please try again.',
+        AppLanguage.tamil: 'குழுசேரலை செயல்படுத்த முடியவில்லை.',
+        AppLanguage.hindi: 'सदस्यता सक्रिय नहीं हो सकी। पुनः प्रयास करें।',
+        AppLanguage.telugu: 'సబ్‌స్క్రిప్షన్ ప్రారంభించలేకపోయాము.',
+        AppLanguage.malayalam: 'സബ്‌സ്‌ക്രിപ്ഷൻ സജീവമാക്കാനായില്ല.',
+        AppLanguage.spanish: 'No se pudo activar la suscripción.',
+      });
+
+  String get restoreSuccess => _t({
+        AppLanguage.english: 'Active subscription restored.',
+        AppLanguage.tamil: 'செயலில் உள்ள திட்டம் மீட்டெடுக்கப்பட்டது.',
+        AppLanguage.hindi: 'सक्रिय सदस्यता पुनर्स्थापित हो गई।',
+        AppLanguage.telugu: 'సక్రియ ప్లాన్ పునరుద్ధరించబడింది.',
+        AppLanguage.malayalam: 'സജീവ പ്ലാൻ പുനഃസ്ഥാപിച്ചു.',
+        AppLanguage.spanish: 'Suscripción activa restaurada.',
+      });
+
+  String get restoreNone => _t({
+        AppLanguage.english: 'No active subscription found on this device.',
+        AppLanguage.tamil: 'இந்தச் சாதனத்தில் செயலில் உள்ள திட்டம் இல்லை.',
+        AppLanguage.hindi: 'इस डिवाइस पर कोई सक्रिय सदस्यता नहीं मिली।',
+        AppLanguage.telugu: 'ఈ పరికరంలో సక్రియ ప్లాన్ కనిపించలేదు.',
+        AppLanguage.malayalam: 'ഈ ഉപകരണത്തിൽ സജീവ പ്ലാൻ കണ്ടെത്തിയില്ല.',
+        AppLanguage.spanish: 'No se encontró una suscripción activa.',
+      });
+
+  String get cancelSubscriptionTitle => _t({
+        AppLanguage.english: 'Cancel subscription?',
+        AppLanguage.tamil: 'குழுசேரலை ரத்துசெய்யவா?',
+        AppLanguage.hindi: 'सदस्यता रद्द करें?',
+        AppLanguage.telugu: 'సబ్‌స్క్రిప్షన్ రద్దు చేయాలా?',
+        AppLanguage.malayalam: 'സബ്‌സ്‌ക്രിപ്ഷൻ റദ്ദാക്കണോ?',
+        AppLanguage.spanish: '¿Cancelar suscripción?',
+      });
+
+  String get cancelSubscriptionBody => _t({
+        AppLanguage.english:
+            'Your local Pro status will revert to the Free plan immediately.',
+        AppLanguage.tamil:
+            'உங்கள் Pro நிலை உடனடியாக இலவச திட்டத்திற்கு மாறும்.',
+        AppLanguage.hindi:
+            'आपकी स्थानीय Pro स्थिति तुरंत मुफ़्त प्लान पर वापस आ जाएगी।',
+        AppLanguage.telugu:
+            'మీ Pro స్థితి వెంటనే ఉచిత ప్లాన్‌కు మారుతుంది.',
+        AppLanguage.malayalam:
+            'നിങ്ങളുടെ Pro നില ഉടൻ സൗജന്യ പ്ലാനിലേക്ക് മാറും.',
+        AppLanguage.spanish:
+            'Tu estado Pro local volverá al plan gratuito de inmediato.',
+      });
+
+  String get keepPlan => _t({
+        AppLanguage.english: 'Keep Plan',
+        AppLanguage.tamil: 'திட்டத்தை வைத்திரு',
+        AppLanguage.hindi: 'प्लान रखें',
+        AppLanguage.telugu: 'ప్లాన్ ఉంచండి',
+        AppLanguage.malayalam: 'പ്ലാൻ തുടരുക',
+        AppLanguage.spanish: 'Mantener plan',
+      });
+
+  String get cancelPlan => _t({
+        AppLanguage.english: 'Cancel Plan',
+        AppLanguage.tamil: 'திட்டத்தை ரத்துசெய்க',
+        AppLanguage.hindi: 'प्लान रद्द करें',
+        AppLanguage.telugu: 'ప్లాన్ రద్దు',
+        AppLanguage.malayalam: 'പ്ലാൻ റദ്ദാക്കുക',
+        AppLanguage.spanish: 'Cancelar plan',
+      });
+
+  String get subscriptionCanceled => _t({
+        AppLanguage.english: 'Subscription canceled.',
+        AppLanguage.tamil: 'குழுசேரல் ரத்து செய்யப்பட்டது.',
+        AppLanguage.hindi: 'सदस्यता रद्द कर दी गई।',
+        AppLanguage.telugu: 'సబ్‌స్క్రిప్షన్ రద్దు చేయబడింది.',
+        AppLanguage.malayalam: 'സബ്‌സ്‌ക്രിപ്ഷൻ റദ്ദാക്കി.',
+        AppLanguage.spanish: 'Suscripción cancelada.',
+      });
+
+  String get demoDisclaimer => _t({
+        AppLanguage.english:
+            'This is a local simulated checkout stored on your device for testing. Connect Google Play Billing before publishing.',
+        AppLanguage.tamil:
+            'இது சோதனைக்காக சாதனத்தில் சேமிக்கப்படும் மாதிரி கொள்முதல் ஆகும். வெளியிடும் முன் Google Play Billing இணைக்கவும்.',
+        AppLanguage.hindi:
+            'यह परीक्षण के लिए डिवाइस पर सहेजा गया डेमो चेकआउट है। प्रकाशन से पहले Google Play Billing जोड़ें।',
+        AppLanguage.telugu:
+            'ఇది పరీక్ష కోసం పరికరంలో సేవ్ చేయబడే డెమో చెక్‌అవుట్. ప్రచురించే ముందు Google Play Billing జోడించండి.',
+        AppLanguage.malayalam:
+            'ഇത് പരീക്ഷണത്തിനായുള്ള ലോക്കൽ ഡെമോ ചെക്കൗട്ടാണ്. പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് Google Play Billing ചേർക്കുക.',
+        AppLanguage.spanish:
+            'Esta es una compra simulada local para pruebas. Conecta Google Play Billing antes de publicar.',
+      });
 }

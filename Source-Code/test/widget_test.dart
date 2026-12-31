@@ -81,4 +81,28 @@ void main() {
     expect(find.text('वर्षाजल'), findsOneWidget);
     expect(find.text('HI'), findsOneWidget);
   });
+
+  testWidgets('Premium subscription purchase flow activates Pro plan',
+      (tester) async {
+    await tester.pumpWidget(const RainWaterApp(showOnboarding: false));
+
+    // Open subscription screen from dashboard PRO chip
+    await tester.tap(find.text('PRO'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('RainWater Pro'), findsOneWidget);
+    expect(find.text('Yearly'), findsOneWidget);
+    expect(find.text('Monthly'), findsOneWidget);
+
+    // Trigger checkout sheet and confirm demo purchase
+    await tester.tap(find.text('Subscribe Now'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Confirm Subscription'), findsOneWidget);
+    await tester.tap(find.text('Confirm & Activate Pro'));
+    await tester.pump(const Duration(milliseconds: 600));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Current Plan Active'), findsOneWidget);
+  });
 }
