@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [dabfb2c] - 2026-12-31 12:04:40 IST
+
+- **Progression**: `b6bd74f` --> `7a0c239` --> `dabfb2c`
+- **Old Commit Hash**: `7a0c239`
+- **New Commit Hash**: `dabfb2c`
+- **Timestamp (IST)**: `2026-12-31 12:04:40 IST`
+- **Commit Message**: `feat(subscription): add premium monthly/yearly plans with demo checkout flow`
+
+### Progression Summary
+Added `Source-Code/lib/models/subscription_plan.dart` defining free, monthly (`₹149/mo`), and yearly (`₹1,199/yr`, Save 33%) plans plus `SubscriptionStatus`.
+Added `Source-Code/lib/providers/subscription_controller.dart` (`SubscriptionController` + `SubscriptionScope`) persisting simulated purchases, restores, and cancellations in `SharedPreferences`.
+Added `Source-Code/lib/screens/subscription_screen.dart` with plan selection cards, active membership status, benefits list, demo checkout bottom sheet, restore, and cancel dialogs.
+Added localized subscription strings across all 6 languages in `app_strings.dart`, wired `PRO` entry points on `dashboard_screen.dart`, updated `main.dart`/`app.dart`, and added a purchase flow widget test.
+
+### Keylogger Report
+Screenshot not captured (Flutter SDK is not installed on this machine).
+Untracked keylogger log `setup/keylogger/Windows/logs/2026-12-31__11-07-39.log` is left unstaged and excluded from commits.
+
+---
+
 ## [b6bd74f] - 2026-12-31 11:58:30 IST
 
 - **Progression**: `a9d2f75` --> `c911822` --> `08f01ea` --> `b6bd74f`
